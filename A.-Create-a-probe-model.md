@@ -20,7 +20,7 @@ We can separate this function in two. One for the amplitude and one for the phas
 
 To determine Cpr we need Rpr. Rpr is found by combining the two above equations :
 
-![image](https://user-images.githubusercontent.com/62649434/77820274-5ab53900-70e1-11ea-932b-1165648bddfc.png)
+![image](https://user-images.githubusercontent.com/62649434/78130476-a8031480-7419-11ea-8749-3b343fac6c3d.png)
 
 We can now get Cpr with these results. It can be acquired through both equations so we have two ways to get Cpr :
 
