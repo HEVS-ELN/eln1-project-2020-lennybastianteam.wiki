@@ -24,7 +24,7 @@ To determine Cpr we need Rpr. Rpr is found by combining the two above equations 
 
 We can now get Cpr with these results. It can be acquired through both equations so we have two ways to get Cpr :
 
-![image](https://user-images.githubusercontent.com/62649434/77820307-8fc18b80-70e1-11ea-8299-1dfdd3709232.png)
+![image](https://user-images.githubusercontent.com/62649434/78127915-4d67b980-7415-11ea-8d53-887ae5b4ef93.png)
 
 ***
 3. MATLAB plots
@@ -36,4 +36,4 @@ With the given measures we can plot Rpr and Cpr in function of the input frequen
 
 And the results for both Cpr :
 
-![image](https://user-images.githubusercontent.com/62649434/77820364-18402c00-70e2-11ea-82f8-7fc54fe23f79.png)
+![image](https://user-images.githubusercontent.com/62649434/78127860-3032eb00-7415-11ea-92ff-d7b9a090d27b.png)
