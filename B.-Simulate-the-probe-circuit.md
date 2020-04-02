@@ -30,6 +30,7 @@ Rpr :
 ![image](https://user-images.githubusercontent.com/62649434/78255035-0baf3f80-74f7-11ea-934f-ea715b14b9ac.png)
 
 Calculcated impedance :
-1: 481,8 kOhm 2: 15,96 kOhm 3: 7,076 kOhm 4: 4,206 kOhm 5: 565 Ohm
+
+1: 481,8 kOhm    2: 15,96 kOhm    3: 7,076 kOhm    4: 4,206 kOhm    5: 565 Ohm
 
 We can now ask for a measure on the real probe and compare the measured and simulated results.
