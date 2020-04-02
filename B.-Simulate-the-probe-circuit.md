@@ -10,10 +10,18 @@ Here are Rpr and Cpr for the chosen input frequency :
 
 Here are the results of the simulation : 
 
+Voltage :
 ![image](https://user-images.githubusercontent.com/62649434/78218933-e9013480-74be-11ea-9d19-1eaada1b4149.png)
+
+Current :
+![image](https://user-images.githubusercontent.com/62649434/78254078-a9097400-74f5-11ea-8de5-d48f5988580a.png)
 
 We can now export the 5 traces of the simulated output and plot them in MATLAB giving us these results : 
 
-![image](https://user-images.githubusercontent.com/62649434/78219164-4301fa00-74bf-11ea-88e0-0dfc71a2c83a.png)
+![image](https://user-images.githubusercontent.com/62649434/78254209-dc4c0300-74f5-11ea-8d4c-87aff9d86d3f.png)
+
+The impedance of the probe can now be calculated with Z = U/I. Here is the graph of the calculated impedance :
+
+![image](https://user-images.githubusercontent.com/62649434/78254326-0998b100-74f6-11ea-96f5-629a90107748.png)
 
 We can now ask for a measure on the real probe and compare the measured and simulated results.
