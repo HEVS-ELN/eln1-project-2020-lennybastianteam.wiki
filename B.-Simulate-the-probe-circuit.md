@@ -24,4 +24,12 @@ The impedance of the probe can now be calculated with Z = U/I. Here is the graph
 
 ![image](https://user-images.githubusercontent.com/62649434/78254326-0998b100-74f6-11ea-96f5-629a90107748.png)
 
+We can already compare the value of the calculated impedance with Rpr :
+
+Rpr : 
+![image](https://user-images.githubusercontent.com/62649434/78255035-0baf3f80-74f7-11ea-934f-ea715b14b9ac.png)
+
+Calculcated impedance :
+1: 481,8 kOhm 2: 15,96 kOhm 3: 7,076 kOhm 4: 4,206 kOhm 5: 565 Ohm
+
 We can now ask for a measure on the real probe and compare the measured and simulated results.
