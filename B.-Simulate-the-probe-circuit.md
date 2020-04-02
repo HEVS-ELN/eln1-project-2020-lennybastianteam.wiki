@@ -27,7 +27,7 @@ The impedance of the probe can now be calculated with Z = U/I. Here is the graph
 We can already compare the value of the calculated impedance with Rpr :
 
 Rpr : 
-![image](https://user-images.githubusercontent.com/62649434/78255035-0baf3f80-74f7-11ea-934f-ea715b14b9ac.png)
+![image](https://user-images.githubusercontent.com/62649434/78255685-f090ff80-74f7-11ea-859c-876468b36b1d.png)
 
 Calculcated impedance :
 
