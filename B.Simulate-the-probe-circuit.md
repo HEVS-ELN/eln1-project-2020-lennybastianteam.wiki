@@ -3,6 +3,7 @@ To continue, we will simulated the probe circuit on LTSpice. Here is the schemat
 ![image](https://user-images.githubusercontent.com/62649434/78218866-cc64fc80-74be-11ea-8255-f991af2558f9.png)
 
 We choose an input frequency of 5[kHz] and the value for the R1 resistor of 5[kOhm].
+
 Here are Rpr and Cpr for the chosen input frequency :
 
 ![image](https://user-images.githubusercontent.com/62649434/78218669-75f7be00-74be-11ea-84a2-3700635abc4b.png)
