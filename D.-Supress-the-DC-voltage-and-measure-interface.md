@@ -1,6 +1,6 @@
 With the previous step we saw that Vee will always be 1.5V lower than the NewGND. That is not the case for Vcc. Vcc will be equal to Vbat - 1.5V. This causes the square wave that we send to the probe to have a DC offset. Because the probe will slowly be damaged by this offset, we need to get rid of it. We do that with a bit of circuit an operational amplifier and some passive components :
 
-![image](https://user-images.githubusercontent.com/62649434/80103038-e355b680-8573-11ea-9f3b-cf62796b266d.png)
+![image](https://user-images.githubusercontent.com/62649434/80580019-2f3cab80-8a0b-11ea-85b3-ed19aac730f8.png)
 
 This circuit allows us to supress the DC voltage while keeping the shape of the wave intact. We will use the IC TLV2764 for this part. They are 4 rail-to-rail input/output op-amps that we can supply with our split supply.
 
@@ -8,7 +8,7 @@ We will then be able to determine the impedance by measuring the input and outpu
 
 To meaasure the voltage and the current in our probe without having influence on the signals, we need an interface between the probe and the GPIO. This interface can be done with some simple op-amp circuit :
 
-![image](https://user-images.githubusercontent.com/62649434/80100523-5826f180-8570-11ea-9db4-9a1e513b592f.png)
+![image](https://user-images.githubusercontent.com/62649434/80579966-1e8c3580-8a0b-11ea-842b-5342c8dc38c1.png)
 
 The signal Umes is measured with a unit gain buffer amplifier which doesn't load the input circuit. The input signal is transfered unaffected to the output.
 
