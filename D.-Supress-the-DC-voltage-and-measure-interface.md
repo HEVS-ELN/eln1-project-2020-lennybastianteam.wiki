@@ -6,7 +6,7 @@ This circuit allows us to supress the DC voltage while keeping the shape of the 
 
 We will then be able to determine the impedance by measuring the input and output voltages.
 
-To meaasure the voltage and the current in our probe without having influence on the signals, we need an interface between the probe and the GPIO. This interface can be done with some simple op-amp circuit :
+To measure the voltage and the current in our probe without having influence on the signals, we need an interface between the probe and the GPIO. This interface can be done with some simple op-amp circuit :
 
 ![image](https://user-images.githubusercontent.com/62649434/80580867-88f1a580-8a0c-11ea-896c-46d7870d112e.png)
 
