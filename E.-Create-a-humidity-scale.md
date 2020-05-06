@@ -4,6 +4,6 @@ Based on the given measures, we can create a scale to tell how wet/dry is our pl
 
 We can now scale this impedance on a scale of 1 to 5; 1 being very dry and 5 being very wet. This formula will result the scale number in function of the impedance: 
 
-![image](https://user-images.githubusercontent.com/62649434/81176005-c625dc80-8fa4-11ea-9dd1-2951e9ce38fc.png)
+![image](https://user-images.githubusercontent.com/62649434/81182506-2705e280-8fae-11ea-889a-6fad8c95dde0.png)
 
-This value will then be rounded and saved in memory.
+This value will then be rounded and if it is lower than 1, it will be set to 1. The result will be saved in memory so we can send it to our phone later.
