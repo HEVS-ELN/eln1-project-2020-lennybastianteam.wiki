@@ -8,7 +8,7 @@ We will then be able to determine the impedance by measuring the input and outpu
 
 To measure the voltage and the current in our probe without having influence on the signals, we need an interface between the probe and the GPIO. This interface can be done with some simple op-amp circuit :
 
-![image](https://user-images.githubusercontent.com/62649434/80684506-1218e300-8ac6-11ea-8083-532b6ad32693.png)
+![image](https://user-images.githubusercontent.com/62649434/81291133-8c6ad980-9069-11ea-9f9e-4b8e710d0f1b.png)
 
 The signal Umes is measured with a unit gain buffer amplifier which doesn't load the input circuit. The input signal is transfered unaffected to the output.
 
