@@ -6,4 +6,4 @@ Everything uses current to function so we have to see how much current every par
 
 ![image](https://user-images.githubusercontent.com/62649434/81298907-baeeb180-9075-11ea-91bb-27095dd8c26c.png)
 
-Everyone of this tasks will be done once every 10 minutes in the day and once every hour in the night. This gives us an average current of 2.339[uA] in the day and 1.723[uA] in the night. With a battery of 150[mAh]. The battery will last 8[years]81[days]10[h].
+Everyone of this tasks will be done once every 10 minutes in the day and once every hour in the night. This gives us an average current of 2.289[uA] in the day and 1.714[uA] in the night. With a battery of 150[mAh]. The battery will last 8[years]129[days]15[h].
