@@ -4,6 +4,6 @@ The processor does a measure every 10 minutes and asks if someone is nearby to s
 
 Everything uses current to function so we have to see how much current every part sinks :
 
-![image](https://user-images.githubusercontent.com/62649434/81297256-4c105900-9073-11ea-8fc2-5442fc5ae3c4.png)
+![image](https://user-images.githubusercontent.com/62649434/81298907-baeeb180-9075-11ea-91bb-27095dd8c26c.png)
 
 Everyone of this tasks will be done once every 10 minutes in the day and once every hour in the night. This gives us an average current of 2.339[uA] in the day and 1.723[uA] in the night. With a battery of 150[mAh]. The battery will last 8[years]81[days]10[h].
