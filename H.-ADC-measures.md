@@ -1,5 +1,5 @@
 The signals Umes, Uin, Umit and Ugnd will be measured through the ADC of our processor (NRF52810).
-The ADC of this processor functions in scan mode. We will use a sample frequency of 100[kHz] to do 64 measures on each of our 4 signals.
+The ADC of this processor functions in scan mode. We will use a sample frequency of 100[kHz] to do 64 measures on the two signals Umes and Uin. We will generate the square input signal and wait 8[ms] before taking measures to insure that the output has stabilised. The measure will then last 2 [ms].
 
 The maximum signal voltage is 3.3 [V] and its frequency 5[kHz]. The ADC has a 12 bits resolution but the 3 LSBs contain only noise and will be ignored leaving us with a 9 bits resolution.
 
