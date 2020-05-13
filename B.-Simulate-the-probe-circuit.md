@@ -8,6 +8,8 @@ Here are Rpr and Cpr for the chosen input frequency :
 
 ![image](https://user-images.githubusercontent.com/62649434/78218669-75f7be00-74be-11ea-84a2-3700635abc4b.png)
 
+![image](https://user-images.githubusercontent.com/62649434/81804972-57073580-951a-11ea-9ccd-c49ced81e7f2.png)
+
 Here are the results of the simulation : 
 
 Voltage :
