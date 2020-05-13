@@ -1,4 +1,4 @@
-With the previous step we saw that Vee will always be 1.5V lower than the NewGND. That is not the case for Vcc. Vcc will be equal to Vbat - 1.5V. This causes the square wave that we send to the probe to have a DC offset. Because the probe will slowly be damaged by this offset, we need to get rid of it. We do that with a bit of circuit an operational amplifier and some passive components :
+With the previous step we saw that Vee will always be 1.5V lower than the GND. That is not the case for Vcc. Vcc will be equal to Vbat - 1.5V. This causes the square wave that we send to the probe to have a DC offset. Because the probe will slowly be damaged by this offset, we need to get rid of it. We do that with a bit of circuit an operational amplifier and some passive components :
 
 ![image](https://user-images.githubusercontent.com/62649434/80580777-65c6f600-8a0c-11ea-99d1-4e1bc2ef8130.png)
 
