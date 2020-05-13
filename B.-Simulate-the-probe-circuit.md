@@ -29,7 +29,7 @@ We can already compare the value of the calculated impedance with Rpr :
 Rpr : 
 ![image](https://user-images.githubusercontent.com/62649434/78255685-f090ff80-74f7-11ea-859c-876468b36b1d.png)
 
-Calculcated impedance :
+Calculated impedance :
 
 1: 481,8 kOhm    2: 15,96 kOhm    3: 7,076 kOhm    4: 4,206 kOhm    5: 565 Ohm
 
