@@ -14,7 +14,7 @@ Our system will advertise itself like this :
 If we choose an advertising intervall of 100 [ms], the average time that a phone would detect us is 5 [s]. We could then process to send our data to the connected phone.
 The current sunk during the 5 seconds of advertisement is 80[uA].
 
-If no phone answers our call after 1 minute, our system will go back to sleep.
+If no phone answers our call after 10 seconds, our system will go back to sleep.
 ***
 Sending datas
 ***
